@@ -1,4 +1,4 @@
-# 
+# Último AutoHotkey flujo de trabajo para Mac OS | Personalizado AutoHotkey flujo de trabajo para PC Windows. Con escaneo profundo y gestión de inicio automático — optimizado para el máximo rendimiento en cada plataforma.
 
 
 
